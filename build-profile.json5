@@ -1,0 +1,60 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/haivo/.ohos/config/default_Sophon_2KaJ98dzVv593ezudJc6-B3a94S2FTtBGsRdLxgmhjE=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BC5A68FB67987B8CD75D4C7FEE82BADBA7378F48AAAEDDC33901B3C6BC581CB2B80753EE4A68412",
+          "profile": "/Users/haivo/.ohos/config/default_Sophon_2KaJ98dzVv593ezudJc6-B3a94S2FTtBGsRdLxgmhjE=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/haivo/.ohos/config/default_Sophon_2KaJ98dzVv593ezudJc6-B3a94S2FTtBGsRdLxgmhjE=.p12",
+          "storePassword": "0000001BC8CB812CDFD01519B05C43DE5A1F85C37EC714B39366C2F8AC0CF7A85BCA340EBF38DEA11EECC9"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        //        "targetSdkVersion": "5.1.0(18)",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sophon",
+      "srcPath": "./sophon",
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@huolala/sophon",
+  "version": "1.0.0",
+  "description": "harmony dev toolkit",
+  "main": "Index.ets",
+  "author": "Joehaivo",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@nutpi/mime-types": "1.0.1",
+    "@mcui/mccharts": "2.8.9",
+    "@ohos/axios": "2.2.4"
+  },
+  "devDependencies": {},
+  "dynamicDependencies": {}
+}

@@ -1,0 +1,64 @@
+{
+  "color": [
+    {
+      "name": "orange",
+      "value": "#FF6600"
+    },
+    {
+      "name": "orange20",
+      "value": "#FFFC8F47"
+    },
+    {
+      "name": "white",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "yellow",
+      "value": "#FFFF00"
+    },
+    {
+      "name": "gray",
+      "value": "#808080"
+    },
+    {
+      "name": "blue",
+      "value": "#0000FF"
+    },
+    {
+      "name": "red",
+      "value": "#ef2424"
+    },
+    {
+      "name": "page_bg",
+      "value": "#F3F4F5"
+    },
+    {
+      "name": "black",
+      "value": "#000000"
+    },
+    {
+      "name": "black10",
+      "value": "#19000000"
+    },
+    {
+      "name": "black20",
+      "value": "#32000000"
+    },
+    {
+      "name": "black40",
+      "value": "#65000000"
+    },
+    {
+      "name": "black60",
+      "value": "#9A000000"
+    },
+    {
+      "name": "black80",
+      "value": "#CB000000"
+    },
+    {
+      "name": "transparent",
+      "value": "#00000000"
+    }
+  ]
+}
